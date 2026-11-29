@@ -1,3 +1,9 @@
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/adheyusuf230801-ship-it/best-two-player-fighting-game-20261129-1200-codex/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/adheyusuf230801-ship-it/best-two-player-fighting-game-20261129-1200-codex/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+
+Built for the [Make the best two-player fighting game](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200) bounty on make.fun.
+
 # EMBERFALL DUEL
 
 Two rivals at the last living furnace. An original, offline, keyboard fighting game for two players, with an optional sparring CPU. All artwork is drawn with Canvas paths and all sounds are synthesized with WebAudio. There are no packages, downloaded assets, or runtime network requests.
